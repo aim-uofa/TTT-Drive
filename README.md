@@ -18,7 +18,7 @@
     ·
     <a href="https://cshen.github.io/">Chunhua Shen</a>
   </p>
-  <h3 align="center"><a href="">Paper</a> | <a href="https://aim-uofa.github.io/TTT-Drive/">Project Page</a></h3>
+  <h3 align="center"><a href="https://arxiv.org/abs/2612.04347">Paper</a> | <a href="https://aim-uofa.github.io/TTT-Drive/">Project Page</a></h3>
   <div align="center"></div>
 </p>
 <p align="center">
@@ -48,11 +48,11 @@ Synchronized views first exchange complementary spatial evidence within each tim
 If you find our work useful for your research, please consider citing us:
 
 ```bibtex
-@article{tttdrive,
+@article{shi2026tttdrive,
   title   = {TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction},
   author  = {Shi, Duochao and Wang, Weijie and Chen, Donny Y. and Zheng, Huanyi and Bian, Jia-Wang and Zhuang, Bohan and Chen, Hao and Shen, Chunhua},
-  journal = {To be announced},
-  year    = {2027}
+  journal = {arXiv preprint arXiv:2612.04347},
+  year    = {2026}
 }
 ```
 
